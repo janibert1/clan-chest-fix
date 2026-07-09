@@ -1,0 +1,6 @@
+name: ClanChestFix
+version: 1.0.0
+main: nl.jdries.clanfix.ClanChestFix
+api-version: '26.1.2'
+description: Prevents clan chest duplication by syncing shared views on close.
+authors: [jdries]
